@@ -1,0 +1,215 @@
+test_slug,test,model,model_date,score_pct,company_reported,measured_by,source_url
+gpqa-diamond,GPQA Diamond,GPT-4 (Mar 2023),2023-03-14,35.73,no,Epoch AI,https://epoch.ai/benchmarks
+gpqa-diamond,GPQA Diamond,GPT-4 Turbo (Nov 2023),2023-11-06,42.36,no,Epoch AI,https://epoch.ai/benchmarks
+gpqa-diamond,GPQA Diamond,Claude 3 Opus,2024-02-29,47.16,no,Epoch AI,https://epoch.ai/benchmarks
+gpqa-diamond,GPQA Diamond,GPT-4o (May 2024),2024-05-13,48.9,no,Epoch AI,https://epoch.ai/benchmarks
+gpqa-diamond,GPQA Diamond,Claude 3.5 Sonnet,2024-06-20,54.04,no,Epoch AI,https://epoch.ai/benchmarks
+gpqa-diamond,GPQA Diamond,o1-mini,2024-09-12,62.37,no,Epoch AI,https://epoch.ai/benchmarks
+gpqa-diamond,GPQA Diamond,o1,2024-12-17,76.77,no,Epoch AI,https://epoch.ai/benchmarks
+gpqa-diamond,GPQA Diamond,o3-mini,2025-01-31,77.02,no,Epoch AI,https://epoch.ai/benchmarks
+gpqa-diamond,GPQA Diamond,Claude 3.7 Sonnet,2025-02-24,79.73,no,Epoch AI,https://epoch.ai/benchmarks
+gpqa-diamond,GPQA Diamond,Gemini 2.5 Pro (Mar 2025),2025-03-25,83.84,no,Epoch AI,https://epoch.ai/benchmarks
+gpqa-diamond,GPQA Diamond,Gemini 2.5 Pro (Jun 2025),2025-06-05,84.85,no,Epoch AI,https://epoch.ai/benchmarks
+gpqa-diamond,GPQA Diamond,Gemini 2.5 Pro (Jun 2025),2025-06-17,85.29,no,Epoch AI,https://epoch.ai/benchmarks
+gpqa-diamond,GPQA Diamond,Grok 4,2025-07-09,87,no,Epoch AI,https://epoch.ai/benchmarks
+gpqa-diamond,GPQA Diamond,GPT-5.1,2025-11-13,87.63,no,Epoch AI,https://epoch.ai/benchmarks
+gpqa-diamond,GPQA Diamond,Gemini 3 Pro,2025-11-18,92.61,no,Epoch AI,https://epoch.ai/benchmarks
+gpqa-diamond,GPQA Diamond,Gemini 3.1 Pro,2026-02-19,94.44,no,Epoch AI,https://epoch.ai/benchmarks
+gpqa-diamond,GPQA Diamond,GPT-5.4 Pro,2026-03-05,94.6,no,Epoch AI,https://epoch.ai/benchmarks
+gpqa-diamond,GPQA Diamond,Gemini 3.7 Flash,2026-08-13,94.82,no,Epoch AI,https://epoch.ai/benchmarks
+gpqa-diamond,GPQA Diamond,Gemini 3.8 Flash,2026-09-02,95.39,no,Epoch AI,https://epoch.ai/benchmarks
+gpqa-diamond,GPQA Diamond,GPT-6 Astra,2026-09-03,95.77,no,Epoch AI,https://epoch.ai/benchmarks
+gpqa-diamond,GPQA Diamond,Gemini 4 Argon,2026-09-30,96.4,no,Epoch AI,https://epoch.ai/benchmarks
+simpleqa-verified,SimpleQA Verified,Claude 3 Opus,2024-02-29,12.6,no,Epoch AI,https://epoch.ai/benchmarks
+simpleqa-verified,SimpleQA Verified,GPT-4o (Aug 2024),2024-08-06,26,no,Epoch AI,https://epoch.ai/benchmarks
+simpleqa-verified,SimpleQA Verified,o1,2024-12-17,41.1,no,Epoch AI,https://epoch.ai/benchmarks
+simpleqa-verified,SimpleQA Verified,o3,2025-04-16,49.4,no,Epoch AI,https://epoch.ai/benchmarks
+simpleqa-verified,SimpleQA Verified,GPT-5,2025-08-07,50.1,no,Epoch AI,https://epoch.ai/benchmarks
+simpleqa-verified,SimpleQA Verified,Gemini 3 Flash,2025-12-17,66.8,no,Epoch AI,https://epoch.ai/benchmarks
+simpleqa-verified,SimpleQA Verified,Gemini 3.1 Pro,2026-02-19,73.5,no,Epoch AI,https://epoch.ai/benchmarks
+simpleqa-verified,SimpleQA Verified,GPT-6 Astra,2026-09-03,75.6,no,Epoch AI,https://epoch.ai/benchmarks
+simpleqa-verified,SimpleQA Verified,Gemini 4 Argon,2026-09-30,76,no,Epoch AI,https://epoch.ai/benchmarks
+mmlu,MMLU,GPT-J-6B,2021-08-05,25.7,yes,XGen-7B Technical Report,http://arxiv.org/abs/2309.03450
+mmlu,MMLU,Gopher (280B),2021-12-08,60,yes,"Scaling Language Models: Methods, Analysis & Insights from Training Gopher",http://arxiv.org/abs/2112.11446
+mmlu,MMLU,davinci-002,2022-03-15,70,yes,GPT-4 Technical Report,https://arxiv.org/pdf/2303.08774
+mmlu,MMLU,GPT-4 (Mar 2023),2023-03-14,86.4,yes,GPT-4 Technical Report,https://arxiv.org/pdf/2303.08774
+mmlu,MMLU,Claude 3.5 Sonnet,2024-06-20,86.5,no,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu
+mmlu,MMLU,Gemini 1.5 Pro (Sept 2024),2024-09-24,86.9,no,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu
+mmlu,MMLU,Claude 3.5 Sonnet (October 2024),2024-10-22,87.3,no,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu
+mmlu,MMLU,GPT-4o (Nov 2024),2024-11-20,88.1,yes,Phi-4 Technical Report,http://arxiv.org/abs/2412.08905
+hellaswag,HellaSwag,GPT-2 (1.5B),2019-11-05,40,yes,Textbooks Are All You Need II: phi-1.5 technical report,http://arxiv.org/abs/2309.05463
+hellaswag,HellaSwag,GPT-3 175B (davinci),2020-05-28,77.5,no,Stanford HELM,https://crfm.stanford.edu/helm/classic/latest/#/groups/hellaswag
+hellaswag,HellaSwag,Megatron-Turing NLG 530B,2021-10-11,82.4,yes,GLaM: Efficient Scaling of Language Models with Mixture-of-Experts,http://arxiv.org/abs/2112.06905
+hellaswag,HellaSwag,PaLM (540B),2022-04-04,83.8,yes,PaLM: Scaling Language Modeling with Pathways,https://www.jmlr.org/papers/volume24/22-1144/22-1144.pdf
+hellaswag,HellaSwag,davinci-003,2022-11-28,85.5,yes,The Falcon Series of Open Language Models,http://arxiv.org/abs/2311.16867
+hellaswag,HellaSwag,GPT-4 (Mar 2023),2023-03-14,95.3,yes,The Falcon Series of Open Language Models,http://arxiv.org/abs/2311.16867
+bbh,BIG-Bench Hard,LLaMA-65B,2023-02-24,58.4,yes,Qwen Technical Report,https://arxiv.org/pdf/2309.16609
+bbh,BIG-Bench Hard,GPT-4 (Jun 2023),2023-06-13,75.12,yes,Baichuan 2: Open Large-scale Language Models,http://arxiv.org/abs/2309.10305
+bbh,BIG-Bench Hard,Gemini 1.5 Pro (Feb 2024),2024-02-15,84,yes,Gemini 1.5 report,https://storage.googleapis.com/deepmind-media/gemini/gemini_v1_5_report.pdf
+bbh,BIG-Bench Hard,Gemini 1.5 Pro (May 2024),2024-05-14,89.2,yes,Gemini 1.5 report,https://storage.googleapis.com/deepmind-media/gemini/gemini_v1_5_report.pdf
+winogrande,WinoGrande,GPT-2 (1.5B),2019-11-05,58.3,yes,Epoch AI,https://epoch.ai/benchmarks
+winogrande,WinoGrande,GPT-J-6B,2021-08-05,64.5,yes,XGen-7B Technical Report,http://arxiv.org/abs/2309.03450
+winogrande,WinoGrande,Megatron-Turing NLG 530B,2021-10-11,78.9,yes,GLaM: Efficient Scaling of Language Models with Mixture-of-Experts,http://arxiv.org/abs/2112.06905
+winogrande,WinoGrande,GLaM,2021-12-13,79.2,yes,GLaM: Efficient Scaling of Language Models with Mixture-of-Experts,http://arxiv.org/abs/2112.06905
+winogrande,WinoGrande,davinci-002,2022-03-15,81.6,yes,GPT-4 technical report,https://arxiv.org/pdf/2303.08774
+winogrande,WinoGrande,PaLM (540B),2022-04-04,85.1,yes,GPT-4 Technical report,https://arxiv.org/pdf/2303.08774
+winogrande,WinoGrande,GPT-4 (Mar 2023),2023-03-14,87.5,yes,GPT-4 technical report,https://arxiv.org/pdf/2303.08774
+winogrande,WinoGrande,Claude 3 Opus,2024-02-29,88.5,yes,"The Claude 3 Model Family: Opus, Sonnet, Haiku",https://assets.anthropic.com/m/61e7d27f8c8f5919/original/Claude-3-Model-Card.pdf
+winogrande,WinoGrande,Llama 3.1-405B,2024-07-23,89.2,yes,DeepSeek-V3 Technical Report,https://arxiv.org/pdf/2412.19437
+arc-ai2,AI2 Reasoning Challenge,GPT-2 (1.5B),2019-11-05,25,yes,Textbooks Are All You Need II: phi-1.5 technical report,http://arxiv.org/abs/2309.05463
+arc-ai2,AI2 Reasoning Challenge,GPT-J-6B,2021-08-05,36.3,yes,XGen-7B Technical Report,http://arxiv.org/abs/2309.03450
+arc-ai2,AI2 Reasoning Challenge,InstructGPT 175B,2022-01-27,53.2,yes,GLaM: Efficient Scaling of Language Models with Mixture-of-Experts,http://arxiv.org/abs/2112.06905
+arc-ai2,AI2 Reasoning Challenge,davinci-002,2022-03-15,85.2,yes,GPT-4 Technical Report,http://arxiv.org/abs/2303.08774
+arc-ai2,AI2 Reasoning Challenge,Stable Beluga 2,2023-07-20,86.1,yes,Qwen Technical Report,https://arxiv.org/abs/2309.16609
+arc-ai2,AI2 Reasoning Challenge,Claude Instant,2023-08-09,86.3,yes,Releasing Claude Instant 1.2,https://www.anthropic.com/news/releasing-claude-instant-1-2
+arc-ai2,AI2 Reasoning Challenge,GPT-3.5 Turbo (Nov 2023),2023-11-06,87.4,yes,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219
+arc-ai2,AI2 Reasoning Challenge,phi-3-medium 14B,2024-04-23,91.6,yes,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219
+arc-ai2,AI2 Reasoning Challenge,"DeepSeek-V2 (MoE-236B, May 2024)",2024-05-07,92.2,yes,DeepSeek-V3 Technical Report,http://arxiv.org/abs/2412.19437
+arc-ai2,AI2 Reasoning Challenge,Llama 3.1-405B,2024-07-23,95.3,yes,DeepSeek-V3 Technical Report,http://arxiv.org/abs/2412.19437
+piqa,PIQA,GPT-2 (1.5B),2019-11-05,70.5,yes,Textbooks Are All You Need II: phi-1.5 technical report,http://arxiv.org/abs/2309.05463
+piqa,PIQA,GPT-Neo-2.7B,2021-03-30,72.9,yes,Textbooks Are All You Need II: phi-1.5 technical report,http://arxiv.org/abs/2309.05463
+piqa,PIQA,GPT-J-6B,2021-08-05,75.4,yes,XGen-7B Technical Report,http://arxiv.org/abs/2309.03450
+piqa,PIQA,Megatron-Turing NLG 530B,2021-10-11,83.19,yes,"Using DeepSpeed and Megatron to Train Megatron-Turing NLG 530B, A Large-Scale Generative Language Model",https://arxiv.org/pdf/2201.11990
+piqa,PIQA,Inflection-1,2023-06-22,84.2,yes,The Falcon Series of Open Language Models,http://arxiv.org/abs/2311.16867
+piqa,PIQA,Falcon-180B,2023-09-06,84.9,yes,The Falcon Series of Open Language Models,http://arxiv.org/abs/2311.16867
+piqa,PIQA,GPT-4o mini,2024-07-18,88.7,yes,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219
+triviaqa,TriviaQA,Gopher (280B),2021-12-08,57.2,yes,LLaMA: Open and Efficient Foundation Language Models,http://arxiv.org/abs/2302.13971
+triviaqa,TriviaQA,GLaM,2021-12-13,75.8,yes,GLaM: Efficient Scaling of Language Models with Mixture-of-Experts,http://arxiv.org/abs/2112.06905
+triviaqa,TriviaQA,PaLM (540B),2022-04-04,81.4,yes,PaLM: Scaling Language Modeling with Pathways,https://www.jmlr.org/papers/volume24/22-1144/22-1144.pdf
+triviaqa,TriviaQA,LLaMA-65B,2023-02-24,86,yes,Llama 2: Open Foundation and Fine-Tuned Chat Models,http://arxiv.org/abs/2307.09288
+triviaqa,TriviaQA,Claude 1.3,2023-04-18,86.7,yes,Model Card and Evaluations for Claude Models,https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf
+triviaqa,TriviaQA,Claude 2,2023-07-11,87.5,yes,Model Card and Evaluations for Claude Models,https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf
+triviaqa,TriviaQA,Llama 2-70B,2023-07-18,87.6,yes,Llama 2: Open Foundation and Fine-Tuned Chat Models,http://arxiv.org/abs/2307.09288
+openbookqa,OpenBookQA,GPT-2 (1.5B),2019-11-05,22.4,yes,Textbooks Are All You Need II: phi-1.5 technical report,http://arxiv.org/abs/2309.05463
+openbookqa,OpenBookQA,GPT-Neo-2.7B,2021-03-30,23.2,yes,Textbooks Are All You Need II: phi-1.5 technical report,http://arxiv.org/abs/2309.05463
+openbookqa,OpenBookQA,GPT-J-6B,2021-08-05,38.2,yes,XGen-7B Technical Report,http://arxiv.org/abs/2309.03450
+openbookqa,OpenBookQA,GLaM,2021-12-13,63,yes,GLaM: Efficient Scaling of Language Models with Mixture-of-Experts,http://arxiv.org/abs/2112.06905
+openbookqa,OpenBookQA,InstructGPT 175B,2022-01-27,65.4,yes,GLaM: Efficient Scaling of Language Models with Mixture-of-Experts,http://arxiv.org/abs/2112.06905
+openbookqa,OpenBookQA,PaLM (540B),2022-04-04,68,yes,PaLM: Scaling Language Modeling with Pathways,https://www.jmlr.org/papers/volume24/22-1144/22-1144.pdf
+openbookqa,OpenBookQA,Mistral 7B v0.1,2023-09-27,79.8,yes,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219
+openbookqa,OpenBookQA,GPT-3.5 Turbo (Nov 2023),2023-11-06,86,yes,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219
+openbookqa,OpenBookQA,phi-3-mini 3.8B,2024-04-23,88,yes,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219
+lambada,LAMBADA,Megatron-Turing NLG 530B,2021-10-11,87.15,yes,"Using DeepSpeed and Megatron to Train Megatron-Turing NLG 530B, A Large-Scale Generative Language Model",https://arxiv.org/pdf/2201.11990
+anli,Adversarial NLI,Megatron-Turing NLG 530B,2021-10-11,39.7,yes,"Using DeepSpeed and Megatron to Train Megatron-Turing NLG 530B, A Large-Scale Generative Language Model",https://arxiv.org/pdf/2201.11990
+anli,Adversarial NLI,Mistral 7B v0.1,2023-09-27,47.1,yes,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219
+anli,Adversarial NLI,GPT-3.5 Turbo (Nov 2023),2023-11-06,58.1,yes,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219
+frontiermath,FrontierMath,GPT-3.5 Turbo (Jan 2024),2024-01-25,0,no,Epoch AI,https://epoch.ai/benchmarks
+frontiermath,FrontierMath,GPT-4 Turbo (Apr 2024),2024-04-09,0.7,no,Epoch AI,https://epoch.ai/benchmarks
+frontiermath,FrontierMath,o1,2024-12-17,14.74,no,Epoch AI,https://epoch.ai/benchmarks
+frontiermath,FrontierMath,o3-mini,2025-01-31,18.6,no,Epoch AI,https://epoch.ai/benchmarks
+frontiermath,FrontierMath,o4-mini,2025-04-16,36.14,no,Epoch AI,https://epoch.ai/benchmarks
+frontiermath,FrontierMath,GPT-5,2025-08-07,55.44,no,Epoch AI,https://epoch.ai/benchmarks
+frontiermath,FrontierMath,GPT-5 Pro,2025-10-07,55.79,no,Epoch AI,https://epoch.ai/benchmarks
+frontiermath,FrontierMath,GPT-5.2 Pro,2025-12-11,74,no,Epoch AI,https://epoch.ai/benchmarks
+frontiermath,FrontierMath,GPT-5.4 Pro,2026-03-05,82.46,no,Epoch AI,https://epoch.ai/benchmarks
+frontiermath,FrontierMath,GPT-5.5 Pro,2026-04-23,87.72,no,Epoch AI,https://epoch.ai/benchmarks
+frontiermath,FrontierMath,GPT-5.6 Sol,2026-07-09,89.12,no,Epoch AI,https://epoch.ai/benchmarks
+frontiermath,FrontierMath,Claude Fable 5.1,2026-09-01,90.18,no,Epoch AI,https://epoch.ai/benchmarks
+frontiermath,FrontierMath,GPT-6 Astra,2026-09-03,93.68,no,Epoch AI,https://epoch.ai/benchmarks
+frontiermath-tier-4,FrontierMath Tier 4,o3-mini,2025-01-31,0,no,Epoch AI,https://epoch.ai/benchmarks
+frontiermath-tier-4,FrontierMath Tier 4,o4-mini,2025-04-16,4.88,no,Epoch AI,https://epoch.ai/benchmarks
+frontiermath-tier-4,FrontierMath Tier 4,GPT-5,2025-08-07,21.95,no,Epoch AI,https://epoch.ai/benchmarks
+frontiermath-tier-4,FrontierMath Tier 4,GPT-5.2 Pro,2025-12-11,46,no,Epoch AI,https://epoch.ai/benchmarks
+frontiermath-tier-4,FrontierMath Tier 4,GPT-5.4 Pro,2026-03-05,58.54,no,Epoch AI,https://epoch.ai/benchmarks
+frontiermath-tier-4,FrontierMath Tier 4,GPT-5.5 Pro,2026-04-23,78.05,no,Epoch AI,https://epoch.ai/benchmarks
+frontiermath-tier-4,FrontierMath Tier 4,Claude Fable 5,2026-06-09,90.2,no,Epoch AI,https://epoch.ai/benchmarks
+frontiermath-tier-4,FrontierMath Tier 4,GPT-6 Astra,2026-09-03,97.6,no,Epoch AI,https://epoch.ai/benchmarks
+frontiermath-tier-4,FrontierMath Tier 4,GPT-6.1 Sol,2026-09-29,100,no,Epoch AI,https://epoch.ai/benchmarks
+frontiermath-erdos,FrontierMath Erdős,GPT-6 Astra (pre-release),2026-09-01,3,no,"Epoch AI, Announcing FrontierMath Erdős",https://epoch.ai/latest/announcing-frontiermath-erdos
+otis-mock-aime,OTIS Mock AIME 2024–2025,GPT-4 (Mar 2023),2023-03-14,0.56,no,Epoch AI,https://epoch.ai/benchmarks
+otis-mock-aime,OTIS Mock AIME 2024–2025,GPT-4 (Jun 2023),2023-06-13,1.11,no,Epoch AI,https://epoch.ai/benchmarks
+otis-mock-aime,OTIS Mock AIME 2024–2025,Claude 2,2023-07-11,2.5,no,Epoch AI,https://epoch.ai/benchmarks
+otis-mock-aime,OTIS Mock AIME 2024–2025,Claude 3 Opus,2024-02-29,4.72,no,Epoch AI,https://epoch.ai/benchmarks
+otis-mock-aime,OTIS Mock AIME 2024–2025,GPT-4 Turbo (Apr 2024),2024-04-09,6.67,no,Epoch AI,https://epoch.ai/benchmarks
+otis-mock-aime,OTIS Mock AIME 2024–2025,Gemini 1.5 Pro (May 2024),2024-05-14,6.81,no,Epoch AI,https://epoch.ai/benchmarks
+otis-mock-aime,OTIS Mock AIME 2024–2025,GPT-4o mini,2024-07-18,6.94,no,Epoch AI,https://epoch.ai/benchmarks
+otis-mock-aime,OTIS Mock AIME 2024–2025,Llama 3.1-405B,2024-07-23,9.72,no,Epoch AI,https://epoch.ai/benchmarks
+otis-mock-aime,OTIS Mock AIME 2024–2025,o1-mini,2024-09-12,46.94,no,Epoch AI,https://epoch.ai/benchmarks
+otis-mock-aime,OTIS Mock AIME 2024–2025,o1,2024-12-17,73.33,no,Epoch AI,https://epoch.ai/benchmarks
+otis-mock-aime,OTIS Mock AIME 2024–2025,o3-mini,2025-01-31,76.94,no,Epoch AI,https://epoch.ai/benchmarks
+otis-mock-aime,OTIS Mock AIME 2024–2025,Grok-3 mini,2025-04-09,77.78,no,Epoch AI,https://epoch.ai/benchmarks
+otis-mock-aime,OTIS Mock AIME 2024–2025,o3,2025-04-16,84.44,no,Epoch AI,https://epoch.ai/benchmarks
+otis-mock-aime,OTIS Mock AIME 2024–2025,Gemini 2.5 Pro (Jun 2025),2025-06-17,84.72,no,Epoch AI,https://epoch.ai/benchmarks
+otis-mock-aime,OTIS Mock AIME 2024–2025,Qwen3-235B-A22B-Thinking (Jul 2025),2025-07-25,86.67,no,Epoch AI,https://epoch.ai/benchmarks
+otis-mock-aime,OTIS Mock AIME 2024–2025,gpt-oss-120b,2025-08-05,88.89,no,Epoch AI,https://epoch.ai/benchmarks
+otis-mock-aime,OTIS Mock AIME 2024–2025,GPT-5,2025-08-07,91.39,no,Epoch AI,https://epoch.ai/benchmarks
+otis-mock-aime,OTIS Mock AIME 2024–2025,GPT-5.2,2025-12-11,96.11,no,Epoch AI,https://epoch.ai/benchmarks
+otis-mock-aime,OTIS Mock AIME 2024–2025,GPT-5.4,2026-03-05,97.78,no,Epoch AI,https://epoch.ai/benchmarks
+otis-mock-aime,OTIS Mock AIME 2024–2025,Claude Opus 4.7,2026-04-16,97.8,no,Epoch AI,https://epoch.ai/benchmarks
+otis-mock-aime,OTIS Mock AIME 2024–2025,GPT-5.5,2026-04-23,100,no,Epoch AI,https://epoch.ai/benchmarks
+math-level-5,MATH Level 5,GPT-4 (Jun 2023),2023-06-13,22.97,no,Epoch AI,https://epoch.ai/benchmarks
+math-level-5,MATH Level 5,GPT-4 Turbo (Nov 2023),2023-11-06,40.02,no,Epoch AI,https://epoch.ai/benchmarks
+math-level-5,MATH Level 5,GPT-4 Turbo (Apr 2024),2024-04-09,46.73,no,Epoch AI,https://epoch.ai/benchmarks
+math-level-5,MATH Level 5,GPT-4o (May 2024),2024-05-13,51.05,no,Epoch AI,https://epoch.ai/benchmarks
+math-level-5,MATH Level 5,Claude 3.5 Sonnet,2024-06-20,51.68,no,Epoch AI,https://epoch.ai/benchmarks
+math-level-5,MATH Level 5,GPT-4o mini,2024-07-18,52.63,no,Epoch AI,https://epoch.ai/benchmarks
+math-level-5,MATH Level 5,GPT-4o (Aug 2024),2024-08-06,53.28,no,Epoch AI,https://epoch.ai/benchmarks
+math-level-5,MATH Level 5,o1-mini,2024-09-12,89.18,no,Epoch AI,https://epoch.ai/benchmarks
+math-level-5,MATH Level 5,o1,2024-12-17,94.71,no,Epoch AI,https://epoch.ai/benchmarks
+math-level-5,MATH Level 5,o3-mini,2025-01-31,96.49,no,Epoch AI,https://epoch.ai/benchmarks
+math-level-5,MATH Level 5,o4-mini,2025-04-16,97.83,no,Epoch AI,https://epoch.ai/benchmarks
+math-level-5,MATH Level 5,GPT-5,2025-08-07,98.13,no,Epoch AI,https://epoch.ai/benchmarks
+gsm8k,GSM8K,GPT-3 175B (davinci),2020-05-28,9,no,Stanford HELM,https://crfm.stanford.edu/helm/classic/latest/#/groups/gsm
+gsm8k,GSM8K,davinci-002,2022-03-15,56.8,no,Stanford HELM,https://crfm.stanford.edu/helm/classic/latest/#/groups/gsm
+gsm8k,GSM8K,davinci-003,2022-11-28,78.2,yes,Qwen Technical Report,https://arxiv.org/abs/2309.16609
+gsm8k,GSM8K,GPT-4 (Mar 2023),2023-03-14,92,yes,GPT-4 Technical Report,http://arxiv.org/abs/2303.08774
+gsm8k,GSM8K,DeepSeek-Coder-V2 236B,2024-06-17,94.5,yes,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186
+chess-puzzles,Chess Puzzles,Claude 3 Opus,2024-02-29,4,no,Epoch AI,https://epoch.ai/benchmarks
+chess-puzzles,Chess Puzzles,GPT-4o (Aug 2024),2024-08-06,9,no,Epoch AI,https://epoch.ai/benchmarks
+chess-puzzles,Chess Puzzles,o1,2024-12-17,11,no,Epoch AI,https://epoch.ai/benchmarks
+chess-puzzles,Chess Puzzles,o3-mini,2025-01-31,15,no,Epoch AI,https://epoch.ai/benchmarks
+chess-puzzles,Chess Puzzles,o3,2025-04-16,37,no,Epoch AI,https://epoch.ai/benchmarks
+chess-puzzles,Chess Puzzles,GPT-5 Pro,2025-10-07,48,no,Epoch AI,https://epoch.ai/benchmarks
+chess-puzzles,Chess Puzzles,GPT-5.2 Pro,2025-12-11,60,no,Epoch AI,https://epoch.ai/benchmarks
+chess-puzzles,Chess Puzzles,GPT-5.5,2026-04-23,63,no,Epoch AI,https://epoch.ai/benchmarks
+chess-puzzles,Chess Puzzles,GPT-5.6 Sol,2026-07-09,68,no,Epoch AI,https://epoch.ai/benchmarks
+chess-puzzles,Chess Puzzles,GPT-6 Astra,2026-09-03,76,no,Epoch AI,https://epoch.ai/benchmarks
+mystery-game-puzzles,Mystery Game Puzzles,GPT-4 (Jun 2023),2023-06-13,12,no,Epoch AI,https://epoch.ai/benchmarks
+mystery-game-puzzles,Mystery Game Puzzles,o3,2025-04-16,29,no,Epoch AI,https://epoch.ai/benchmarks
+mystery-game-puzzles,Mystery Game Puzzles,Gemini 3.1 Pro,2026-02-19,34,no,Epoch AI,https://epoch.ai/benchmarks
+mystery-game-puzzles,Mystery Game Puzzles,GPT-5.4,2026-03-05,37,no,Epoch AI,https://epoch.ai/benchmarks
+mystery-game-puzzles,Mystery Game Puzzles,GPT-5.5,2026-04-23,56,no,Epoch AI,https://epoch.ai/benchmarks
+mystery-game-puzzles,Mystery Game Puzzles,GPT-5.6 Sol,2026-07-09,58,no,Epoch AI,https://epoch.ai/benchmarks
+mystery-game-puzzles,Mystery Game Puzzles,Claude Opus 5,2026-07-24,59,no,Epoch AI,https://epoch.ai/benchmarks
+mystery-game-puzzles,Mystery Game Puzzles,GPT-6 Astra,2026-09-03,84,no,Epoch AI,https://epoch.ai/benchmarks
+ebr-bench,Earthborne Rangers (EBR-bench),Claude Opus 4.1,2025-08-05,7.94,no,Epoch AI,https://epoch.ai/benchmarks
+ebr-bench,Earthborne Rangers (EBR-bench),GPT-5,2025-08-07,12.7,no,Epoch AI,https://epoch.ai/benchmarks
+ebr-bench,Earthborne Rangers (EBR-bench),Claude Opus 4.5,2025-11-24,14.29,no,Epoch AI,https://epoch.ai/benchmarks
+ebr-bench,Earthborne Rangers (EBR-bench),GPT-5.2,2025-12-11,23.02,no,Epoch AI,https://epoch.ai/benchmarks
+ebr-bench,Earthborne Rangers (EBR-bench),GPT-5.4,2026-03-05,25.4,no,Epoch AI,https://epoch.ai/benchmarks
+ebr-bench,Earthborne Rangers (EBR-bench),GPT-5.5,2026-04-23,34.29,no,Epoch AI,https://epoch.ai/benchmarks
+ebr-bench,Earthborne Rangers (EBR-bench),Claude Fable 5,2026-06-09,39.52,no,Epoch AI,https://epoch.ai/benchmarks
+ebr-bench,Earthborne Rangers (EBR-bench),GPT-5.6 Sol,2026-07-09,44.76,no,Epoch AI,https://epoch.ai/benchmarks
+ebr-bench,Earthborne Rangers (EBR-bench),Claude Opus 5,2026-07-24,45.71,no,Epoch AI,https://epoch.ai/benchmarks
+ebr-bench,Earthborne Rangers (EBR-bench),Claude Fable 5.1,2026-09-01,57.14,no,Epoch AI,https://epoch.ai/benchmarks
+ebr-bench,Earthborne Rangers (EBR-bench),GPT-6 Astra,2026-09-03,76.19,no,Epoch AI,https://epoch.ai/benchmarks
+ebr-bench,Earthborne Rangers (EBR-bench),GPT-6.1 Terra,2026-10-26,78.1,no,Epoch AI,https://epoch.ai/benchmarks
+swe-bench-verified,SWE-bench Verified,GPT-4o (Nov 2024),2024-11-20,30.99,no,Epoch AI,https://epoch.ai/benchmarks
+swe-bench-verified,SWE-bench Verified,Claude 3.7 Sonnet,2025-02-24,60.95,no,Epoch AI,https://epoch.ai/benchmarks
+swe-bench-verified,SWE-bench Verified,o3,2025-04-16,62.32,no,Epoch AI,https://epoch.ai/benchmarks
+swe-bench-verified,SWE-bench Verified,Claude Opus 4,2025-05-22,70.66,no,Epoch AI,https://epoch.ai/benchmarks
+swe-bench-verified,SWE-bench Verified,Claude Opus 4.1,2025-08-05,73.35,no,Epoch AI,https://epoch.ai/benchmarks
+swe-bench-verified,SWE-bench Verified,GPT-5,2025-08-07,73.55,no,Epoch AI,https://epoch.ai/benchmarks
+swe-bench-verified,SWE-bench Verified,Claude Opus 4.5,2025-11-24,76.65,no,Epoch AI,https://epoch.ai/benchmarks
+swe-bench-verified,SWE-bench Verified,Claude Opus 4.6,2026-02-05,78.72,no,Epoch AI,https://epoch.ai/benchmarks
+swe-bench-verified,SWE-bench Verified,Claude Opus 4.7,2026-04-16,83.47,no,Epoch AI,https://epoch.ai/benchmarks
+mirrorcode,MirrorCode,GPT-5,2025-08-07,4.44,no,Epoch AI,https://epoch.ai/benchmarks
+mirrorcode,MirrorCode,Gemini 3.1 Pro,2026-02-19,8.89,no,Epoch AI,https://epoch.ai/benchmarks
+mirrorcode,MirrorCode,GPT-5.4,2026-03-05,15.56,no,Epoch AI,https://epoch.ai/benchmarks
+mirrorcode,MirrorCode,Claude Opus 4.7,2026-04-16,31.11,no,Epoch AI,https://epoch.ai/benchmarks
+mirrorcode,MirrorCode,Claude Fable 5,2026-06-09,63.89,no,Epoch AI,https://epoch.ai/benchmarks
+mirrorcode,MirrorCode,Claude Fable 5.1,2026-09-01,73.3,no,Epoch AI,https://epoch.ai/benchmarks
+mirrorcode,MirrorCode,Claude Opus 5.5,2026-09-22,78.89,no,Epoch AI,https://epoch.ai/benchmarks
+surface-evolver,Surface Evolver Bench,gpt-oss-120b,2025-08-05,25,no,yhenon.github.io,https://yhenon.github.io/surface-evolver-llm-eval/
+surface-evolver,Surface Evolver Bench,Gemma 4 31B IT,2026-04-02,30.62,no,yhenon.github.io,https://yhenon.github.io/surface-evolver-llm-eval/
+surface-evolver,Surface Evolver Bench,Qwen 3.6 35B-A3B,2026-04-14,44.38,no,yhenon.github.io,https://yhenon.github.io/surface-evolver-llm-eval/
+surface-evolver,Surface Evolver Bench,GPT-5.5,2026-04-23,88.13,no,yhenon.github.io,https://yhenon.github.io/surface-evolver-llm-eval/
+surface-evolver,Surface Evolver Bench,Claude Fable 5,2026-06-09,95,no,yhenon.github.io,https://yhenon.github.io/surface-evolver-llm-eval/
+furniture-assembly,Furniture Assembly,Claude Opus 4.5,2025-11-24,28.33,no,Epoch AI,https://epoch.ai/benchmarks
+furniture-assembly,Furniture Assembly,GPT-5.2,2025-12-11,38.33,no,Epoch AI,https://epoch.ai/benchmarks
+furniture-assembly,Furniture Assembly,GPT-5.5,2026-04-23,44.17,no,Epoch AI,https://epoch.ai/benchmarks
+furniture-assembly,Furniture Assembly,GPT-5.6 Sol,2026-07-09,56.67,no,Epoch AI,https://epoch.ai/benchmarks
+furniture-assembly,Furniture Assembly,Claude Opus 5,2026-07-24,60.83,no,Epoch AI,https://epoch.ai/benchmarks
+furniture-assembly,Furniture Assembly,Claude Fable 5.1,2026-09-01,70,no,Epoch AI,https://epoch.ai/benchmarks
+furniture-assembly,Furniture Assembly,GPT-6 Astra,2026-09-03,80,no,Epoch AI,https://epoch.ai/benchmarks
+furniture-assembly,Furniture Assembly,Claude Opus 5.5,2026-09-22,83.33,no,Epoch AI,https://epoch.ai/benchmarks
